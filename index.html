@@ -1,0 +1,1462 @@
+<!doctype html>
+<html lang="zh-Hant">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>1/1–1/6 北海道冬季慢旅｜完整行程、美食與手機行動指南</title>
+        <style>
+            :root {
+                --bg-main: #0f1218;
+                --bg-card: #161b24;
+                --bg-elevated: #1d2430;
+                --bg-spot: #222a38;
+                --text-primary: #ece7de;
+                --text-secondary: #b6b0a5;
+                --text-muted: #848078;
+                --border-subtle: rgba(236, 231, 222, 0.12);
+
+                --accent-gold: #d4a359; /* 交通與核心亮點 */
+                --accent-rose: #e07a7a; /* 雪地與長輩安全提醒 */
+                --accent-sage: #7fb39b; /* 每日午晚餐與美食 */
+                --accent-sky: #7aa6d8; /* 天氣與交通停駛備案 */
+                --accent-plum: #b58fd6; /* 冬季裝備與雪地活動 */
+                --accent-amber: #e2b86b; /* 景點導覽 */
+                --accent-teal: #6cc4b8; /* 航班與飯店資訊 */
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                background-color: var(--bg-main);
+                background-image:
+                    radial-gradient(circle at 15% 10%, rgba(212, 163, 89, 0.08), transparent 40%),
+                    radial-gradient(circle at 85% 25%, rgba(127, 179, 155, 0.07), transparent 45%),
+                    radial-gradient(circle at 50% 90%, rgba(122, 166, 216, 0.07), transparent 45%);
+                color: var(--text-primary);
+                font-family: -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Noto Sans TC', 'Segoe UI', sans-serif;
+                line-height: 1.7;
+                padding: 20px 14px 56px;
+            }
+
+            .container {
+                max-width: 780px;
+                margin: 0 auto;
+            }
+
+            /* 頁首文藝標題區 */
+            .hero {
+                background: linear-gradient(145deg, rgba(28, 35, 48, 0.95), rgba(18, 22, 30, 0.95));
+                border: 1px solid var(--border-subtle);
+                border-top: 3px solid var(--accent-gold);
+                border-radius: 18px;
+                padding: 24px 20px;
+                margin-bottom: 20px;
+                box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+            }
+
+            .hero-tag {
+                display: inline-block;
+                font-size: 12px;
+                letter-spacing: 0.12em;
+                color: var(--accent-gold);
+                border: 1px solid rgba(212, 163, 89, 0.35);
+                border-radius: 999px;
+                padding: 3px 12px;
+                margin-bottom: 10px;
+            }
+
+            .hero h1 {
+                font-size: 23px;
+                font-weight: 600;
+                letter-spacing: 0.04em;
+                margin-bottom: 8px;
+                color: #f6f2ea;
+            }
+
+            .hero p {
+                font-size: 14px;
+                color: var(--text-secondary);
+            }
+
+            .meta-pills {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                margin-top: 14px;
+            }
+
+            .pill {
+                font-size: 12px;
+                padding: 5px 10px;
+                border-radius: 10px;
+                background: rgba(255, 255, 255, 0.04);
+                border: 1px solid var(--border-subtle);
+                color: var(--text-secondary);
+            }
+
+            /* 快速導覽列 */
+            .quick-nav {
+                display: flex;
+                gap: 8px;
+                overflow-x: auto;
+                padding-bottom: 8px;
+                margin-bottom: 20px;
+                scrollbar-width: none;
+                position: sticky;
+                top: 0;
+                z-index: 20;
+                background: rgba(15, 18, 24, 0.88);
+                backdrop-filter: blur(10px);
+                padding-top: 8px;
+            }
+
+            .quick-nav::-webkit-scrollbar {
+                display: none;
+            }
+
+            .quick-nav a {
+                flex: 0 0 auto;
+                text-decoration: none;
+                font-size: 13px;
+                color: var(--text-primary);
+                background: var(--bg-card);
+                border: 1px solid var(--border-subtle);
+                border-radius: 12px;
+                padding: 7px 12px;
+                transition: all 0.2s ease;
+            }
+
+            .quick-nav a:hover {
+                border-color: var(--accent-gold);
+                color: var(--accent-gold);
+            }
+
+            /* 航班與住宿資訊專區 */
+            .flight-box {
+                background: var(--bg-card);
+                border: 1px solid var(--border-subtle);
+                border-left: 4px solid var(--accent-teal);
+                border-radius: 16px;
+                padding: 18px;
+                margin-bottom: 20px;
+                box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+            }
+
+            .flight-box h2 {
+                font-size: 17px;
+                color: var(--accent-teal);
+                margin-bottom: 12px;
+                letter-spacing: 0.03em;
+            }
+
+            .flight-list {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 10px;
+                margin-bottom: 12px;
+            }
+
+            .flight-item {
+                background: var(--bg-elevated);
+                border: 1px solid rgba(236, 231, 222, 0.08);
+                border-radius: 12px;
+                padding: 12px 14px;
+                font-size: 13.5px;
+            }
+
+            .flight-top {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 6px;
+                margin-bottom: 4px;
+            }
+
+            .flight-code {
+                font-weight: 700;
+                color: #f6f2ea;
+                font-size: 14.5px;
+            }
+
+            .flight-date-tag {
+                font-size: 12px;
+                color: var(--accent-teal);
+                background: rgba(108, 196, 184, 0.12);
+                border: 1px solid rgba(108, 196, 184, 0.3);
+                padding: 1px 8px;
+                border-radius: 999px;
+            }
+
+            .flight-route {
+                color: var(--accent-gold);
+                font-weight: 600;
+                font-size: 13.5px;
+                margin-bottom: 4px;
+            }
+
+            .flight-meta {
+                color: var(--text-secondary);
+                font-size: 13px;
+            }
+
+            .flight-tips {
+                background: rgba(108, 196, 184, 0.07);
+                border-left: 3px solid var(--accent-teal);
+                border-radius: 10px;
+                padding: 11px 14px;
+                font-size: 13.2px;
+                color: var(--text-secondary);
+            }
+
+            .flight-tips strong {
+                color: var(--accent-teal);
+            }
+
+            .flight-tips ul {
+                padding-left: 18px;
+                margin-top: 4px;
+            }
+
+            .flight-tips li {
+                margin-bottom: 5px;
+            }
+
+            /* 總則卡片 */
+            .guide-box {
+                background: var(--bg-card);
+                border: 1px solid var(--border-subtle);
+                border-left: 4px solid var(--accent-plum);
+                border-radius: 16px;
+                padding: 18px;
+                margin-bottom: 22px;
+            }
+
+            .guide-box h2 {
+                font-size: 17px;
+                color: var(--accent-plum);
+                margin-bottom: 10px;
+                letter-spacing: 0.03em;
+            }
+
+            .guide-box ul {
+                padding-left: 18px;
+                font-size: 14px;
+                color: var(--text-secondary);
+            }
+
+            .guide-box li {
+                margin-bottom: 8px;
+            }
+
+            /* 每日行程卡片 */
+            .day-card {
+                background: var(--bg-card);
+                border: 1px solid var(--border-subtle);
+                border-radius: 18px;
+                padding: 20px 18px;
+                margin-bottom: 22px;
+                box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+            }
+
+            .day-header {
+                border-bottom: 1px dashed rgba(236, 231, 222, 0.16);
+                padding-bottom: 12px;
+                margin-bottom: 14px;
+            }
+
+            .day-date {
+                font-size: 12px;
+                color: var(--accent-gold);
+                letter-spacing: 0.08em;
+                font-weight: 600;
+            }
+
+            .day-title {
+                font-size: 19px;
+                font-weight: 600;
+                color: #f7f3eb;
+                margin-top: 2px;
+            }
+
+            .day-sub {
+                font-size: 13.5px;
+                color: var(--text-secondary);
+                margin-top: 6px;
+            }
+
+            /* 景點導覽卡片群組 */
+            .spots-section {
+                margin-top: 14px;
+            }
+
+            .spots-heading {
+                font-size: 14px;
+                font-weight: 700;
+                color: var(--accent-amber);
+                letter-spacing: 0.05em;
+                margin-bottom: 10px;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+            }
+
+            .spot-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            @media (min-width: 640px) {
+                .spot-grid {
+                    grid-template-columns: 1fr 1fr;
+                }
+                .spot-card.full-span {
+                    grid-column: 1 / -1;
+                }
+            }
+
+            .spot-card {
+                background: var(--bg-spot);
+                border: 1px solid rgba(236, 231, 222, 0.1);
+                border-radius: 14px;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                transition:
+                    transform 0.2s ease,
+                    border-color 0.2s ease;
+            }
+
+            .spot-card:hover {
+                border-color: rgba(212, 163, 89, 0.45);
+            }
+
+            .spot-img-wrap {
+                position: relative;
+                width: 100%;
+                height: 175px;
+                background: linear-gradient(135deg, #242d3d, #181e29);
+                overflow: hidden;
+            }
+
+            .spot-img-wrap img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.35s ease;
+            }
+
+            .spot-card:hover .spot-img-wrap img {
+                transform: scale(1.03);
+            }
+
+            .spot-badge {
+                position: absolute;
+                top: 10px;
+                left: 10px;
+                background: rgba(15, 18, 24, 0.78);
+                backdrop-filter: blur(6px);
+                color: var(--accent-gold);
+                font-size: 11px;
+                font-weight: 600;
+                padding: 3px 9px;
+                border-radius: 999px;
+                border: 1px solid rgba(212, 163, 89, 0.35);
+                z-index: 2;
+            }
+
+            .spot-body {
+                padding: 14px;
+                display: flex;
+                flex-direction: column;
+                flex: 1;
+                justify-content: space-between;
+            }
+
+            .spot-title {
+                font-size: 15.5px;
+                font-weight: 600;
+                color: #f6f2ea;
+                margin-bottom: 4px;
+            }
+
+            .spot-en {
+                font-size: 12px;
+                color: var(--text-muted);
+                margin-bottom: 8px;
+                display: block;
+            }
+
+            .spot-desc {
+                font-size: 13.3px;
+                color: var(--text-secondary);
+                line-height: 1.65;
+                margin-bottom: 12px;
+            }
+
+            .spot-tip {
+                font-size: 12.2px;
+                color: #cbbba0;
+                background: rgba(212, 163, 89, 0.08);
+                border-left: 2.5px solid var(--accent-gold);
+                padding: 6px 9px;
+                border-radius: 6px;
+                margin-bottom: 12px;
+            }
+
+            .map-btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 6px;
+                width: 100%;
+                padding: 8px 12px;
+                border-radius: 10px;
+                background: rgba(122, 166, 216, 0.14);
+                border: 1px solid rgba(122, 166, 216, 0.35);
+                color: #b4d4fa;
+                font-size: 12.8px;
+                font-weight: 600;
+                text-decoration: none;
+                transition: all 0.2s ease;
+            }
+
+            .map-btn:hover {
+                background: rgba(122, 166, 216, 0.26);
+                color: #ffffff;
+            }
+
+            /* 資訊區塊 */
+            .section-block {
+                margin-top: 12px;
+                padding: 12px 14px;
+                border-radius: 12px;
+                background: var(--bg-elevated);
+                font-size: 14px;
+            }
+
+            .sec-rail {
+                border-left: 3.5px solid var(--accent-gold);
+            }
+            .sec-rail .sec-label {
+                color: var(--accent-gold);
+            }
+
+            .sec-food {
+                border-left: 3.5px solid var(--accent-sage);
+            }
+            .sec-food .sec-label {
+                color: var(--accent-sage);
+            }
+
+            .sec-weather {
+                border-left: 3.5px solid var(--accent-sky);
+            }
+            .sec-weather .sec-label {
+                color: var(--accent-sky);
+            }
+
+            .sec-safety {
+                border-left: 3.5px solid var(--accent-rose);
+            }
+            .sec-safety .sec-label {
+                color: var(--accent-rose);
+            }
+
+            .sec-ski {
+                border-left: 3.5px solid var(--accent-plum);
+            }
+            .sec-ski .sec-label {
+                color: var(--accent-plum);
+            }
+
+            .sec-label {
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+                margin-bottom: 6px;
+                display: block;
+            }
+
+            .section-block p,
+            .section-block li {
+                color: var(--text-secondary);
+                font-size: 13.8px;
+            }
+
+            .section-block ol,
+            .section-block ul {
+                padding-left: 18px;
+            }
+
+            .section-block li {
+                margin-bottom: 6px;
+            }
+
+            .transport-sub {
+                margin-top: 8px;
+                padding: 10px 12px;
+                border-radius: 10px;
+                background: rgba(15, 18, 24, 0.45);
+                border: 1px solid rgba(236, 231, 222, 0.08);
+            }
+
+            .transport-sub-title {
+                font-weight: 700;
+                color: #f3eadb;
+                font-size: 13.5px;
+                margin-bottom: 4px;
+                display: block;
+            }
+
+            code {
+                background: rgba(255, 255, 255, 0.08);
+                padding: 1px 6px;
+                border-radius: 5px;
+                font-size: 12.5px;
+                color: #f1dec0;
+            }
+
+            /* 表格樣式（手機可橫向捲動） */
+            .table-wrap {
+                overflow-x: auto;
+                margin-top: 24px;
+                border-radius: 16px;
+                border: 1px solid var(--border-subtle);
+                background: var(--bg-card);
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                min-width: 580px;
+                font-size: 13px;
+            }
+
+            th {
+                background: #1f2735;
+                color: var(--accent-gold);
+                text-align: left;
+                padding: 12px 14px;
+                border-bottom: 1px solid var(--border-subtle);
+                font-weight: 600;
+            }
+
+            td {
+                padding: 11px 14px;
+                border-bottom: 1px solid rgba(236, 231, 222, 0.07);
+                color: var(--text-secondary);
+                vertical-align: top;
+            }
+
+            tr:last-child td {
+                border-bottom: none;
+            }
+
+            a {
+                color: #9ec5f8;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+            }
+
+            a:hover {
+                color: #c8defc;
+            }
+
+            .footer-note {
+                margin-top: 24px;
+                text-align: center;
+                font-size: 12.5px;
+                color: var(--text-muted);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header class="hero">
+                <div class="hero-tag">HOKKAIDO WINTER JOURNAL · SAPPORO, OTARU, ASAHIKAWA &amp; TOYA</div>
+                <h1>1/1–1/6 北海道冬季慢旅｜完整行程、美食與手機指南</h1>
+                <p>
+                    2027/01/01（五）～ 2027/01/06（三）｜2 位成人（約 36 歲與 66 歲）｜24 吋＋26 吋行李箱｜5 晚全程入住
+                    <strong>the b 札幌大通</strong>（原 WBF 札幌中央），兼顧長輩體力、雪地樂趣、海鮮大餐與串燒吃到飽。
+                </p>
+                <div class="meta-pills">
+                    <span class="pill">✈️ 航班：FD242 / FD243</span>
+                    <span class="pill">🏨 住宿：the b 札幌大通（5 晚）</span>
+                    <span class="pill">🦀 1/2 螃蟹海鮮大餐 · 1/5 串燒吃到飽</span>
+                    <span class="pill">🛡️ 每日附天氣/交通停駛備案</span>
+                </div>
+            </header>
+
+            <nav class="quick-nav" aria-label="每日行程快速跳轉">
+                <a href="#flights">航班與飯店</a>
+                <a href="#rules">冬季與長輩總則</a>
+                <a href="#d0101">1/1 抵達與初詣</a>
+                <a href="#d0102">1/2 小樽與螃蟹</a>
+                <a href="#d0103">1/3 旭山企鵝</a>
+                <a href="#d0104">1/4 洞爺湖登別</a>
+                <a href="#d0105">1/5 雪地與串燒</a>
+                <a href="#d0106">1/6 場外市場返台</a>
+                <a href="#links">實用連結</a>
+            </nav>
+
+            <!-- 航班與住宿專區 -->
+            <section id="flights" class="flight-box">
+                <h2>✈️ 航班與住宿資訊（皆為當地時間）</h2>
+                <div class="flight-list">
+                    <div class="flight-item">
+                        <div class="flight-top">
+                            <span class="flight-code">FD242 · 去程航班</span>
+                            <span class="flight-date-tag">2027/01/01（五）出發</span>
+                        </div>
+                        <div class="flight-route">台北桃園（TPE）➔ 新千歲機場（CTS）</div>
+                        <div class="flight-meta">
+                            起飛：<strong>05:55（TPE）</strong> ｜ 抵達：<strong>10:40（CTS 當地時間）</strong>
+                        </div>
+                    </div>
+
+                    <div class="flight-item">
+                        <div class="flight-top">
+                            <span class="flight-code">FD243 · 回程航班</span>
+                            <span class="flight-date-tag">2027/01/06（三）返台</span>
+                        </div>
+                        <div class="flight-route">新千歲機場（CTS）➔ 台北桃園（TPE）</div>
+                        <div class="flight-meta">
+                            起飛：<strong>14:00（CTS 當地時間）</strong> ｜ 抵達：<strong>17:55（TPE）</strong>
+                        </div>
+                    </div>
+
+                    <div class="flight-item">
+                        <div class="flight-top">
+                            <span class="flight-code">連住 5 晚飯店：the b 札幌大通（原 WBF 札幌中央）</span>
+                            <span class="flight-date-tag">1/1 – 1/6</span>
+                        </div>
+                        <div class="flight-route">札幌市中心大通／狸小路1丁目／二條市場步行圈</div>
+                        <div class="flight-meta">
+                            距離地鐵大通站約 2 分鐘步行，免去每日更換飯店與雪地拖 24 吋＋26 吋行李箱的奔波。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-tips">
+                    <strong>⏰ 冬季元旦期間行前關鍵提醒</strong>
+                    <ul>
+                        <li>
+                            <strong>1/1 元旦營業狀況</strong>：旭山動物園於 <strong>12/30–1/1 休園</strong>（已排於 1/3 前往）；元旦當天部分百貨與個人小店公休，適合參拜神社與選擇連鎖/機場/飯店周邊餐飲。
+                        </li>
+                        <li>
+                            <strong>24 吋＋26 吋行李箱走法</strong>：1/1 進市區與 1/6 返機場皆優先搭乘<strong>機場直達巴士</strong>（大通公園站上下車），比扛行李上下車站樓梯或擠電車更省力。
+                        </li>
+                        <li>
+                            <strong>長輩防滑與保暖</strong>：務必備妥鞋底可套式<strong>簡易冰爪</strong>（約 ¥1,000–1,500）與洋蔥式穿搭，室內暖氣極強，內層建議搭配方便穿脫的保暖衣著。
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="rules" class="guide-box">
+                <h2>❄️ 冬季雪地、大眾運輸與長輩同行總則</h2>
+                <ul>
+                    <li>
+                        <strong>大眾運輸與 IC 卡</strong>：札幌地鐵、JR 快速 Airport、旭川電氣軌道巴士與新千歲機場巴士多支援交通 IC 卡（如 Kitaca / Suica / ICOCA），建議提前確認餘額充足。
+                    </li>
+                    <li>
+                        <strong>JR 特急指定席</strong>：1/3 往返旭川的 JR 特急丁香號／神威號建議抵日當天先至新千歲機場或 JR 札幌站劃位，確保兩人相鄰座位與充足的行李放置空間。
+                    </li>
+                    <li>
+                        <strong>雪地活動安全</strong>：1/5 雪上摩托車與雪盆皆不需滑雪基礎；長輩若不想自己騎雪上摩托車可選雙人共乘，玩雪盆則優先選有輸送帶上坡的場地，避免雪地爬坡耗盡體力。
+                    </li>
+                    <li>
+                        <strong>防滑與節奏控管</strong>：冰面與壓實積雪極滑，長輩行走請放慢腳步、雙手勿插口袋以維持平衡，遇風雪或體力下滑時果斷啟用當日備案。
+                    </li>
+                </ul>
+            </section>
+
+            <!-- DAY 1: 2027/01/01 -->
+            <article id="d0101" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/01（五）</div>
+                    <div class="day-title">抵達札幌・北海道神宮新年初詣・市區夜遊</div>
+                    <div class="day-sub">
+                        10:40 抵達新千歲機場，搭直達巴士進大通寄放 24＋26 吋行李；下午體驗元旦初詣，傍晚看時計台與電視塔燈飾。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">元旦新年初詣</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=900&q=80"
+                                    alt="北海道神宮雪景參道"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">北海道神宮</h3>
+                                    <span class="spot-en">Hokkaido Jingu</span>
+                                    <p class="spot-desc">
+                                        1/1 正值日本元旦，可感受當地人新年參拜（初詣）的熱鬧氛圍。高聳杉木與白雪覆蓋的鳥居、本殿相互映襯，參拜後可品嚐現烤判官餅配熱茶暖身。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 圓山公園站 2 號出口（有電梯）出站後，可轉搭巴士 1 站至「神宮前」下車，省去雪地步行。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Hokkaido+Jingu+Sapporo"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（北海道神宮）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">市區經典地標</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1578637387939-43c525550085?auto=format&fit=crop&w=900&q=80"
+                                    alt="札幌冬季街景與燈光"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">札幌時計台 &amp; 大通公園電視塔</h3>
+                                    <span class="spot-en">Sapporo Clock Tower &amp; TV Tower</span>
+                                    <p class="spot-desc">
+                                        傍晚回到大通一帶，可近距離欣賞百年木造時計台與冬季點燈的札幌電視塔及大通公園雪景，步行距離短、動線輕鬆，適合第一天調整時差。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 距離飯店僅約 5–8 分鐘步程，冷了隨時可回飯店或走入地下街休息。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Sapporo+Clock+Tower"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（札幌時計台）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚌 詳細交通方式與出站指引</span>
+                    <ol>
+                        <li>
+                            <strong>新千歲機場 ➔ 飯店（攜帶 24＋26 吋行李箱）</strong>：10:40 抵達並完成入境後，前往國際線航廈 <strong>1 樓「84 號乘車處」</strong>搭乘「新千歲機場連絡巴士（往札幌都心）」（約每 15–30 分鐘一班，建議搭 11:46 或 12:16 左右班次），車程約 70 分鐘。於 <strong>「大通公園（南1條西3丁目）」</strong> 站下車，向東步行約 4 分鐘至 <strong>the b 札幌大通</strong>（先寄放行李，15:00 後入住）。
+                        </li>
+                        <li>
+                            <strong>飯店 ➔ 北海道神宮</strong>：步行約 2 分鐘至地鐵 <strong>「大通站」</strong>（可搭電梯至月台），搭地鐵東西線（往宮之澤方向）約 5 分鐘至 <strong>「圓山公園站」</strong>，由 <strong>2 號出口（有電梯）</strong> 出站後，可於站前巴士站搭 JR 巴士 1 站至「神宮前」下車即達，或步行約 15 分鐘。
+                        </li>
+                        <li>
+                            <strong>神宮 ➔ 時計台／電視塔／飯店</strong>：搭地鐵東西線返回 <strong>「大通站」</strong>，由大通站地下連通道或地面出口步行前往時計台、大通公園與狸小路周邊。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 午餐與晚餐推薦</span>
+                    <ul>
+                        <li>
+                            <strong>午餐（簡單套餐 / 機場或大通周邊）</strong>：1/1 元旦部分市區個人小店公休，建議直接在 <strong>新千歲機場國內線 3 樓餐廳／美食街</strong> 享用簡單套餐（如拉麵套餐、海鮮丼飯套餐或定食）後再搭巴士進市區，省時又不怕撲空。
+                        </li>
+                        <li>
+                            <strong>晚餐（簡單暖胃 / 狸小路周邊）</strong>：傍晚參拜結束後，於飯店旁的 <strong>狸小路商店街</strong> 挑選 1/1 正常營業的湯咖哩、拉麵或連鎖定食套餐簡單吃，讓長輩早點回飯店休息。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若遇大雪班機延誤或市區暴雪，取消北海道神宮戶外參拜，直接從大通站走入 <strong>「札幌地下歩行空間（Chi-Ka-Ho）」</strong> 與地下街，全程在室內暖氣空間逛街、吃拉麵／湯咖哩與採買防寒小物。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與雪地安全提醒</span>
+                    <p>
+                        1/1 參拜人潮較多，神社參道與階梯若有積雪易滑，請穿好防滑鞋／冰爪並扶穩扶手；傍晚氣溫快速下降，務必戴毛帽與手套。
+                    </p>
+                </div>
+            </article>
+
+            <!-- DAY 2: 2027/01/02 -->
+            <article id="d0102" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/02（六）</div>
+                    <div class="day-title">小樽經典漫遊（南小樽進、小樽出）＋螃蟹海鮮大餐</div>
+                    <div class="day-sub">
+                        搭 JR 快速 Airport 由南小樽一路順坡逛到小樽運河，再由 JR 小樽站搭車回札幌享用豐盛螃蟹與海鮮吃到飽大餐。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">堺町通經典起點</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80"
+                                    alt="小樽復古街景與建築"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">小樽音樂盒堂本館 &amp; 堺町通</h3>
+                                    <span class="spot-en">Otaru Music Box Museum &amp; Sakaimachi</span>
+                                    <p class="spot-desc">
+                                        紅磚拱廊與各式音樂盒展示極具懷舊魅力，門口的蒸氣鐘定時噴出白煙；沿著堺町通一路往下坡逛至北菓樓、六花亭、LeTAO 與玻璃工藝館，可邊走邊暖身與試吃點心。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 由南小樽往小樽運河方向走多為緩下坡，對 66 歲長輩膝蓋相對友善。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Otaru+Music+Box+Museum"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（小樽音樂盒堂本館）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">冬季煤氣燈雪景</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1513407030578-fd9b532b548f?auto=format&fit=crop&w=900&q=80"
+                                    alt="冬季夜晚水岸燈光景致"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">小樽運河</h3>
+                                    <span class="spot-en">Otaru Canal</span>
+                                    <p class="spot-desc">
+                                        石造倉庫沿著運河排列，冬季傍晚天色漸暗後煤氣燈與燈飾亮起，積雪屋頂與倒影交織出小樽最具代表性的冬日畫面。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 運河旁步道易有結冰，拍照時請站在安全平坦處並留意腳下。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Otaru+Canal"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（小樽運河）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚄 詳細交通方式與出站指引</span>
+                    <ol>
+                        <li>
+                            <strong>札幌 ➔ 南小樽</strong>：08:45 自飯店步行至地鐵 <strong>「大通站」</strong>，搭南北線 1 站至 <strong>「札幌站」</strong>，依指標前往 JR <strong>1～4 號月台</strong> 搭乘 <strong>09:10 或 09:33 發車的「JR 快速 Airport（往小樽）」</strong>，約 30 分鐘於 <strong>09:41 或 10:03 抵達「南小樽站」</strong>。南小樽站出口唯一（有階梯），出站後順下坡步行約 7 分鐘即達堺町通起點。
+                        </li>
+                        <li>
+                            <strong>小樽運河 ➔ JR 小樽站 ➔ 札幌</strong>：逛完小樽運河後，沿中央通步行約 10 分鐘至 <strong>「JR 小樽站」</strong>，搭乘 <strong>16:30 或 17:00 左右發車的「JR 快速 Airport」</strong>，約 32 分鐘返回 <strong>「JR 札幌站」</strong>，再轉地鐵南北線至 <strong>「大通站」</strong> 或 <strong>「薄野站」</strong> 前往晚餐。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 午餐與晚餐推薦（含螃蟹／海鮮大餐）</span>
+                    <ul>
+                        <li>
+                            <strong>午餐（簡單套餐）</strong>：於 <strong>小樽三角市場</strong> 或堺町通周邊享用迷你海鮮丼套餐、現烤干貝或輕食簡餐，份量適中不吃太撐，替晚間螃蟹大餐留空間。
+                        </li>
+                        <li>
+                            <strong>晚餐（海鮮／螃蟹大餐）</strong>：回到札幌市區後，安排螃蟹與海鮮饗宴！可選薄野區的 <strong>All you can eat crab KANIZA Sapporo</strong>（螃蟹吃到飽，地鐵南北線至薄野站步行前往），或大通 BISSE 3 樓的 <strong>耀い</strong>（與地鐵大通站連通，室內免吹風且可享用螃蟹與海鮮肉品吃到飽）。熱門時段建議提前預約。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若沿海風雪大導致 JR 函館本線停駛或延誤，改搭 <strong>「北海道中央巴士（高速小樽號）」</strong>（從大通西 4 丁目或札幌站前巴士總站發車，走高速公路）；若暴雪無法前往小樽，則改逛札幌站周邊百貨（如大丸札幌）與室內美食街，晚餐照常享用螃蟹海鮮大餐。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與雪地安全提醒</span>
+                    <p>
+                        小樽坡道與運河邊雪地容易壓實成冰，建議全程穿著防滑鞋／冰爪；傍晚回程搭 JR 時留意月台與車廂間隙。
+                    </p>
+                </div>
+            </article>
+
+            <!-- DAY 3: 2027/01/03 -->
+            <article id="d0103" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/03（日）</div>
+                    <div class="day-title">旭山動物園看企鵝散步・旭川拉麵村</div>
+                    <div class="day-sub">
+                        搭 JR 特急轉巴士前往旭山動物園觀賞 11:00 企鵝散步，下午於旭川拉麵村享用熱湯拉麵套餐後返回札幌。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">11:00 企鵝散步</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=900&q=80"
+                                    alt="雪地企鵝生態畫面"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">旭山動物園</h3>
+                                    <span class="spot-en">Asahiyama Zoo</span>
+                                    <p class="spot-desc">
+                                        冬季限定「企鵝散步」是全場最大亮點，國王企鵝在雪地步道上近距離搖擺走過；搭配北極熊館、海豹館與小貓熊吊橋等行動展示，生動有趣，長輩也容易看得入迷。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 冬季開園時間為 10:30–15:30，建議 10:50 前抵達企鵝散步路線卡位看 11:00 場次。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Asahiyama+Zoo+Asahikawa"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（旭山動物園）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">旭川拉麵聚集地</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80"
+                                    alt="熱騰騰日式拉麵"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">旭川拉麵村</h3>
+                                    <span class="spot-en">Asahikawa Ramen Village</span>
+                                    <p class="spot-desc">
+                                        匯集多家旭川代表性拉麵店，濃郁卻不膩口的醬油、味噌與鹽味湯頭最適合在零下低溫後暖胃，店內座位舒適，適合安排簡單拉麵套餐。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 從動物園搭巴士往旭川站方向中途於「永山2條19丁目」下車步行約 5 分鐘可達。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Asahikawa+Ramen+Village"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（旭川拉麵村）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚄 詳細交通方式與出站指引</span>
+                    <ol>
+                        <li>
+                            <strong>札幌 ➔ 旭川 ➔ 旭山動物園</strong>：07:50 自大通站搭地鐵至 <strong>「JR 札幌站」</strong>，於 <strong>2～4 號月台</strong> 搭乘 <strong>08:30 發車的「JR 特急丁香號（Lilac 5號，往旭川）」</strong>（約 1 小時 25 分，<strong>09:55 抵「JR 旭川站」</strong>）。由旭川站 <strong>「東口」</strong> 出站至站前 <strong>「6 號巴士乘車處」</strong>，搭 <strong>10:10 發車的「旭川電氣軌道巴士 47 號（或 10:25 的 41 號）」</strong>，約 40 分鐘於 <strong>10:49 抵達「旭山動物園」</strong>。
+                        </li>
+                        <li>
+                            <strong>動物園 ➔ 旭川拉麵村 ➔ 旭川站 ➔ 札幌</strong>：約 14:40 或 15:10 搭巴士離開動物園，可先至旭川拉麵村用餐，再搭巴士回 <strong>「JR 旭川站」</strong> 搭乘 <strong>17:30 或 18:30 左右發車的「JR 特急神威號（Kamui）」</strong>（約 1 小時 25 分）返回札幌。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 午餐與晚餐推薦</span>
+                    <ul>
+                        <li>
+                            <strong>午餐（簡單套餐 / 旭川拉麵村）</strong>：於 <strong>旭川拉麵村</strong> 點選招牌醬油或味噌拉麵套餐（可搭配煎餃、叉燒飯或半碗份量），出餐快又保暖。
+                        </li>
+                        <li>
+                            <strong>晚餐（簡單套餐 / 札幌站或大通周邊）</strong>：搭 JR 特急回到札幌後，直接在 <strong>大丸札幌（Daimaru Sapporo）</strong> 餐廳樓層、車站周邊或飯店附近享用定食、咖哩飯或烏龍麵套餐，讓長輩早點回飯店休息。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若暴風雪導致往旭川的 JR 特急或巴士停駛，改前往札幌市區的 <strong>「札幌市圓山動物園」</strong>（地鐵圓山公園站轉乘前往，室內館舍多可避寒），下午搭配 <strong>AOAO SAPPORO 都市型水族館</strong>（狸小路 moyuk SAPPORO 4–6 樓）與市區室內用餐。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與雪地安全提醒</span>
+                    <p>
+                        旭山動物園內部有坡道，走累了就進室內暖氣休憩室休息，切勿勉強趕看所有展館；旭川氣溫通常比札幌更低，請加強頭部與手部保暖。
+                    </p>
+                </div>
+            </article>
+
+            <!-- DAY 4: 2027/01/04 -->
+            <article id="d0104" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/04（一）</div>
+                    <div class="day-title">洞爺湖＆登別地獄谷一日遊</div>
+                    <div class="day-sub">
+                        參加札幌出發一日遊巴士團，免去冬季郊區轉車麻煩，一次看盡洞爺湖雪景、昭和新山與登別地獄谷火山白煙奇景。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">不凍湖與羊蹄山雪景</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+                                    alt="冬季山脈與雪地景觀"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">洞爺湖展望台（筒倉展望台） &amp; 昭和新山</h3>
+                                    <span class="spot-en">Silo Observatory, Lake Toya &amp; Showa-Shinzan</span>
+                                    <p class="spot-desc">
+                                        洞爺湖為日本最北端不凍湖之一，冬季湖面不結冰卻被白雪環繞，搭配遠方羊蹄山與冒著白煙的昭和新山紅褐色岩壁，展現北海道特有的火山與雪國地貌。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 巴士停留時間通常較緊湊，下車後抓準集合時間，風大處請戴好帽子與圍巾。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Silo+Observatory+Lake+Toya"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（洞爺湖筒倉展望台）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">冰火交融火山奇景</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+                                    alt="寒冷山區與霧氣景觀"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">登別地獄谷</h3>
+                                    <span class="spot-en">Noboribetsu Jigokudani</span>
+                                    <p class="spot-desc">
+                                        火山口遺跡終年噴出硫磺氣體與溫泉白煙，冬日雪花飄落在熱氣升騰的岩壁與溪谷間，形成極具震撼力的冰火對比景觀。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 步道與木棧道易有結冰或水氣凝結濕滑，長輩行走請務必注意腳下防滑。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Noboribetsu+Jigokudani"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（登別地獄谷）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚌 詳細交通方式與集合指引</span>
+                    <ol>
+                        <li>
+                            <strong>去程集合</strong>：參加札幌出發一日遊巴士團，通常於 <strong>07:45–08:00</strong> 在 <strong>「札幌站北口團體巴士乘車處」</strong> 或 <strong>「大通公園（札幌電視塔 1 樓集合點）」</strong> 上車（從飯店步行至電視塔約 5 分鐘，訂購時優先選大通集合點更省力）。
+                        </li>
+                        <li>
+                            <strong>回程解散</strong>：約 <strong>18:00–18:30</strong> 返回札幌市區（大通或札幌站附近解散），再步行或搭地鐵返回飯店或前往晚餐。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 午餐與晚餐推薦</span>
+                    <ul>
+                        <li>
+                            <strong>午餐（簡單套餐）</strong>：依一日遊行程安排於洞爺湖或登別溫泉街周邊用餐，選擇熱湯定食、咖哩飯套餐或溫泉拉麵簡餐，快速保暖又不拖延集合時間。
+                        </li>
+                        <li>
+                            <strong>晚餐（清淡暖胃定食 / 日式簡餐）</strong>：結束一整天巴士行程回到札幌市區後，建議在飯店或大通周邊挑選日式定食、烏龍麵或壽司套餐，讓腸胃與長輩體力都舒緩一下。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若遇暴風雪或高速公路封閉導致一日遊巴士團取消，改搭 <strong>「定山溪溫泉河童號巴士（Kappa Liner）」</strong>（自大通西 1 丁目站上車，車程約 60 分鐘，須留意預約與班次）前往定山溪泡日歸溫泉與吃溫泉街定食。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與雪地安全提醒</span>
+                    <p>
+                        一日遊下車點多為戶外風口或火山地形，下車前先穿戴好手套、圍巾與冰爪；請嚴格遵守導遊與司機宣布的集合時間，避免長輩在雪地久候。
+                    </p>
+                </div>
+            </article>
+
+            <!-- DAY 5: 2027/01/05 -->
+            <article id="d0105" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/05（二）</div>
+                    <div class="day-title">雪地玩樂（雪上摩托車 / 雪盆）＋白色戀人公園＋串燒吃到飽</div>
+                    <div class="day-sub">
+                        安排不滑雪的雪地活動（雪上摩托車或雪盆），下午前往白色戀人公園看燈飾與吃甜點，晚上在薄野享受炭火串燒吃到飽。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日雪地與景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">雪上摩托車 / 雪盆</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=900&q=80"
+                                    alt="冬季雪林與雪地活動景觀"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">雪上摩托車（Wonderland Sapporo）或 瀧野雪世界雪盆</h3>
+                                    <span class="spot-en">Snowmobile / Takino Snow World</span>
+                                    <p class="spot-desc">
+                                        想體驗速度與雪林穿越可選 <strong>Wonderland Sapporo</strong> 雪上摩托車（長輩可共乘）；若想輕鬆玩雪盆，<strong>國營瀧野鈴蘭丘陵公園</strong> 冬季雪盆區設有長滑道與輸送帶上坡，免爬坡、長輩也能開心玩。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 瀧野雪世界冬季雪盆區開放與營運日依當季雪況公告為準，出發前請再次確認。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Wonderland+Sapporo"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（Wonderland Sapporo）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">歐式莊園與巧克力</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=900&q=80"
+                                    alt="歐式建築與暖色燈光"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">白色戀人公園</h3>
+                                    <span class="spot-en">Shiroi Koibito Park</span>
+                                    <p class="spot-desc">
+                                        歐式磚瓦建築搭配冬季雪景與燈飾相當夢幻，玩雪後走進室內參觀巧克力工坊、喝杯熱可可或吃霜淇淋，既能拍照又能讓長輩充分回溫。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 地鐵宮之澤站 5 號出口（有電梯）出站後步行約 7 分鐘可達。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Shiroi+Koibito+Park+Sapporo"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（白色戀人公園）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚄 詳細交通方式與出站指引</span>
+                    <ol>
+                        <li>
+                            <strong>雪地活動交通</strong>：若選 <strong>Wonderland Sapporo</strong>，預約時直接選大通／薄野周邊指定飯店免費接駁（約 09:00 左右接送，約 13:00 送回市區，免轉車）；若選 <strong>國營瀧野鈴蘭丘陵公園</strong>，自 <strong>「大通站」</strong> 搭地鐵南北線至終點 <strong>「真駒內站」</strong>，出站至 <strong>「2 號巴士乘車處」</strong> 搭中央巴士「真 106（瀧野線）」至「鈴蘭公園東口」下車。
+                        </li>
+                        <li>
+                            <strong>前往白色戀人公園</strong>：回到 <strong>「大通站」</strong> 轉搭地鐵東西線（往宮之澤方向）至終點 <strong>「宮之澤站」</strong>，由 <strong>5 號出口（有電梯）</strong> 出站步行約 7 分鐘。
+                        </li>
+                        <li>
+                            <strong>前往薄野串燒晚餐</strong>：搭地鐵東西線回 <strong>「大通站」</strong> 轉南北線至 <strong>「薄野站」</strong>，步行數分鐘即達薄野南 4 條西 3 丁目一帶。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-ski">
+                    <span class="sec-label">🧤 雪地活動與防寒貼士</span>
+                    <p>
+                        玩雪上摩托車與雪盆時，防水手套、防風褲與護目鏡／太陽眼鏡非常重要；玩完雪若襪子或袖口沾到雪水融化，建議先回飯店或進室內更換乾燥衣物再吃晚餐。
+                    </p>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 午餐與晚餐推薦（含串燒吃到飽）</span>
+                    <ul>
+                        <li>
+                            <strong>午餐（簡單套餐）</strong>：於玩雪場地簡餐區、<strong>白色戀人公園</strong> 內餐廳或宮之澤站周邊享用咖哩飯、三明治或輕食套餐，方便掌握下午動線。
+                        </li>
+                        <li>
+                            <strong>晚餐（串燒吃到飽）</strong>：晚上來到薄野享用串燒吃到飽！可選薄野南 4 條西 3 丁目的 <strong>焼き鳥食べ飲み放題 おすすめ屋 札幌すすきの店</strong>（烤雞肉串吃到飽），或同區北星大樓地下 1 樓的 <strong>Yakitori, Kushikatsu &amp; All-You-Can-Drink Tama Susukino Shop</strong>（烤串與炸串吃到飽）。建議事先預約並請店家安排靠邊座位，讓長輩用餐更自在。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若遇暴風雪導致戶外雪場關閉，上午改逛飯店步行約 3 分鐘的 <strong>「二條市場」</strong> 與 <strong>「狸小路商店街」</strong>，下午前往全室內的 <strong>「AOAO SAPPORO 都市型水族館」</strong>，晚餐照常前往薄野享用串燒吃到飽。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與雪地安全提醒</span>
+                    <p>
+                        雪盆滑行與雪上摩托車請務必遵守工作人員安全說明；居酒屋內人聲或煙味較濃時，適時休息並補充溫開水，避免久坐著涼。
+                    </p>
+                </div>
+            </article>
+
+            <!-- DAY 6: 2027/01/06 -->
+            <article id="d0106" class="day-card">
+                <div class="day-header">
+                    <div class="day-date">2027/01/06（三）</div>
+                    <div class="day-title">札幌場外市場海鮮早餐・新千歲機場返台（FD243）</div>
+                    <div class="day-sub">
+                        上午搭計程車至場外市場吃海鮮早餐，回飯店取 24＋26 吋行李後搭直達巴士前往新千歲機場，搭 14:00 班機返台。
+                    </div>
+                </div>
+
+                <div class="spots-section">
+                    <div class="spots-heading">📍 當日景點導覽與地圖</div>
+                    <div class="spot-grid">
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">道地批發市場早餐</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?auto=format&fit=crop&w=900&q=80"
+                                    alt="日式海鮮料理與壽司丼飯"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">札幌中央批發市場「場外市場」</h3>
+                                    <span class="spot-en">Sapporo Curb Market</span>
+                                    <p class="spot-desc">
+                                        通道比二條市場寬敞，聚集多家海鮮食堂與海產店，適合一早品嚐現烤花魚定食、海鮮丼或蟹肉料理，也能順便選購干貝、昆布等伴手禮。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 早上退房後先將 24＋26 吋行李寄放飯店，搭計程車往返場外市場最省力。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=Sapporo+Curb+Market"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（札幌場外市場）</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="spot-card">
+                            <div class="spot-img-wrap">
+                                <span class="spot-badge">14:00 起飛 · 最後採買</span>
+                                <img
+                                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+                                    alt="機場航廈與航班出發"
+                                    loading="lazy"
+                                    onerror="this.style.display = 'none'"
+                                />
+                            </div>
+                            <div class="spot-body">
+                                <div>
+                                    <h3 class="spot-title">新千歲機場（CTS）</h3>
+                                    <span class="spot-en">New Chitose Airport</span>
+                                    <p class="spot-desc">
+                                        FD243 於 <strong>14:00</strong> 起飛，建議 <strong>11:30–11:45 左右抵達機場</strong>。完成報到與托運後，國內線 2–3 樓伴手禮店與美食街齊全，可在抓緊時間用餐與採買後通關登機。
+                                    </p>
+                                    <div class="spot-tip">
+                                        💡 冬季機場巴士容易受路面雪況影響，務必提早出門並預留緩衝時間。
+                                    </div>
+                                </div>
+                                <a
+                                    class="map-btn"
+                                    href="https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >📍 開啟 Google Maps（新千歲機場）</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block sec-rail">
+                    <span class="sec-label">🚌 詳細交通方式與出站指引</span>
+                    <ol>
+                        <li>
+                            <strong>飯店 ➔ 場外市場 ➔ 飯店</strong>：07:30 左右辦理退房並將 24＋26 吋行李箱寄放飯店櫃台，請飯店櫃台協助叫計程車前往 <strong>場外市場</strong>（車程約 12 分鐘）；約 09:30–09:45 搭計程車返回飯店取行李，步行約 4 分鐘至 <strong>「大通公園（南1條西3丁目）」</strong> 巴士站。
+                        </li>
+                        <li>
+                            <strong>飯店周邊 ➔ 新千歲機場</strong>：搭乘 <strong>10:15 左右發車的「新千歲機場連絡巴士」</strong>（車程約 70–80 分鐘，冬季預留雪地緩衝），約 <strong>11:30–11:45 直達「新千歲機場國際線航廈」</strong>，辦理報到托運後前往登機門搭 <strong>14:00 FD243</strong> 返台（17:55 抵 TPE）。
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="section-block sec-food">
+                    <span class="sec-label">🍽️ 早餐與午餐推薦</span>
+                    <ul>
+                        <li>
+                            <strong>早餐（場外市場海鮮定食 / 丼飯）</strong>：於 <strong>札幌場外市場</strong> 享用烤魚定食、海鮮丼或熱湯暖身，份量依長輩食量調整。
+                        </li>
+                        <li>
+                            <strong>午餐（簡單套餐 / 新千歲機場美食街）</strong>：抵達 <strong>新千歲機場</strong> 完成托運後，在國內線 3 樓美食街或餐廳享用拉麵套餐、丼飯或壽司套餐，注意用餐時間並預留安檢與登機時間。
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-block sec-weather">
+                    <span class="sec-label">🌦️ 天氣不好 / 交通停駛備案</span>
+                    <p>
+                        若遇大雪導致機場巴士停駛或嚴重塞車，務必提前於 <strong>09:30</strong> 直接從飯店門口搭計程車前往 <strong>「JR 札幌站」</strong>（車程約 6 分鐘），改搭 <strong>「JR 快速 Airport」</strong>（車程約 37 分鐘，不受路面塞車影響）直達新千歲機場地下 1 樓，再搭電梯／手扶梯上出發大廳；午餐改於機場內快速解決。
+                    </p>
+                </div>
+
+                <div class="section-block sec-safety">
+                    <span class="sec-label">🛡️ 長輩與返程安全提醒</span>
+                    <p>
+                        清晨地面可能結冰，上下計程車與行走至巴士站時請扶穩長輩；護照、機票、冰爪與液體／保溫瓶規範請提前整理好，避免托運或安檢時手忙腳亂。
+                    </p>
+                </div>
+            </article>
+
+            <section id="links" class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>類別</th>
+                            <th>項目／網站名稱</th>
+                            <th>快速查詢或 Google Maps 連結</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>住宿飯店</td>
+                            <td>the b 札幌大通（原 WBF 札幌中央）</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=the+b+sapporo+odori+sapporo" target="_blank" rel="noopener">Google Maps 位置</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 1 景點</td>
+                            <td>北海道神宮 / 札幌時計台</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Hokkaido+Jingu+Sapporo" target="_blank" rel="noopener">北海道神宮地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=Sapporo+Clock+Tower" target="_blank" rel="noopener">時計台地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 2 景點</td>
+                            <td>小樽音樂盒堂本館 / 小樽運河</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Otaru+Music+Box+Museum" target="_blank" rel="noopener">音樂盒堂地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=Otaru+Canal" target="_blank" rel="noopener">小樽運河地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 3 景點</td>
+                            <td>旭山動物園 / 旭川拉麵村</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Asahiyama+Zoo+Asahikawa" target="_blank" rel="noopener">旭山動物園地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=Asahikawa+Ramen+Village" target="_blank" rel="noopener">拉麵村地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 4 景點</td>
+                            <td>洞爺湖筒倉展望台 / 登別地獄谷</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Silo+Observatory+Lake+Toya" target="_blank" rel="noopener">洞爺湖展望台地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=Noboribetsu+Jigokudani" target="_blank" rel="noopener">登別地獄谷地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 5 雪地與景點</td>
+                            <td>Wonderland Sapporo / 白色戀人公園</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Wonderland+Sapporo" target="_blank" rel="noopener">Wonderland 地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=Shiroi+Koibito+Park+Sapporo" target="_blank" rel="noopener">白色戀人公園地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Day 6 市場與機場</td>
+                            <td>札幌場外市場 / 新千歲機場</td>
+                            <td>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Sapporo+Curb+Market" target="_blank" rel="noopener">場外市場地圖</a> ｜ <a href="https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport" target="_blank" rel="noopener">新千歲機場地圖</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>交通查詢</td>
+                            <td>JR 北海道 / 新千歲機場巴士</td>
+                            <td>
+                                <a href="https://www.jrhokkaido.co.jp/" target="_blank" rel="noopener">JR 北海道官網</a> ｜ <a href="https://www.new-chitose-airport.jp/tw/access/bus/" target="_blank" rel="noopener">新千歲機場巴士資訊</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <p class="footer-note">1/1–1/6 北海道冬季慢旅手機指南｜祝兩位旅途順心、雪況美好、平安愉快</p>
+        </div>
+    </body>
+</html>
